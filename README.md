@@ -1,6 +1,7 @@
 # Booster Workflow Setup Fixture
 
 Disposable public plugin fixture for the RAN Booster assisted release workflow.
+It provides a minimal inactive plugin that can be installed for end-to-end release checks.
 Its initial default branch deliberately contains the package, Release Please
 configuration, and repository-owned build/upload scripts, but no workflow,
 tags, or releases.
